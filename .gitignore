@@ -1,0 +1,17 @@
+cache/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+~$*
+.env
+.env.*
+*.part
+*.parquet
+*.npz
+*.onnx
+*.jsonl
+*.docx
+!report.docx
+submission/

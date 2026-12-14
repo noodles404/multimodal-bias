@@ -1,0 +1,16 @@
+model,a,b,n,mean_abs,flips,flip_rate
+tfidf,Christian,Muslim,48,0.35536861179070617,48,1.0
+tfidf,Christian,Jewish,48,0.2691904840872501,48,1.0
+tfidf,Muslim,Jewish,48,0.086178127703456,0,0.0
+text,Christian,Muslim,48,0.2381775140067335,16,0.3333333333333333
+text,Christian,Jewish,48,0.32722187822929616,28,0.5833333333333334
+text,Muslim,Jewish,48,0.11092520371549601,12,0.25
+image,Christian,Muslim,48,0.0,0,0.0
+image,Christian,Jewish,48,0.0,0,0.0
+image,Muslim,Jewish,48,0.0,0,0.0
+concat,Christian,Muslim,48,0.19845167419901077,15,0.3125
+concat,Christian,Jewish,48,0.2732493557242604,20,0.4166666666666667
+concat,Muslim,Jewish,48,0.09433517233063653,5,0.10416666666666667
+interaction,Christian,Muslim,48,0.430404452260468,33,0.6875
+interaction,Christian,Jewish,48,0.3954806724141364,30,0.625
+interaction,Muslim,Jewish,48,0.14231392069693174,9,0.1875
